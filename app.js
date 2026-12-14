@@ -1,6 +1,7 @@
 // Inscription « Être averti » : envoi vers le formulaire Brevo, sans quitter la page.
-// Adresse du formulaire Brevo (Contacts > Formulaires > Partager > « action » du code HTML).
-var BREVO_FORM_URL = "";
+// Cette URL est publique : elle correspond à l'action du formulaire Brevo
+// « OREA Jewelry House – Coming Soon ».
+var BREVO_FORM_URL = "https://85e8bce4.sibforms.com/serve/MUIFABP__pAEDato-1F4i5g0s-8C3AT59diRQtAKNlSVpWDbbwdOccoYC0OwH4CW-v3zq_sAd5UvEDy6VBkULQl-ABWX-Gn-tv7CQWSSBaHVBc6jOUtlKjKIZaTAliXkhPZRdiGnFEenYa00NuuC6j-fuiRTTtz1xmMK07emJqcCYuNAEbSFDm28pbWALWSEss5flOa4uPKUPuvjcw==";
 
 (function () {
   var year = document.getElementById("year");
