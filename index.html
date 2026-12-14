@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ORÉA Jewelry House · Bientôt en ligne</title>
+  <meta name="description" content="ORÉA Jewelry House, bijoux d'exception. Soyez les premiers informés du lancement et bénéficiez d'avantages exclusifs.">
+  <meta name="theme-color" content="#1f0306">
+  <link rel="canonical" href="https://www.oreajewelry.be/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ORÉA Jewelry House · Coming Soon">
+  <meta property="og:description" content="Soyez les premiers informés du lancement et bénéficiez d'avantages exclusifs.">
+  <meta property="og:url" content="https://www.oreajewelry.be/">
+  <meta property="og:image" content="https://www.oreajewelry.be/assets/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preload" href="fonts/cinzel.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Symboles réutilisés -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="star" viewBox="0 0 24 24"><path d="M12 0 C12.6 8 16 11.4 24 12 C16 12.6 12.6 16 12 24 C11.4 16 8 12.6 0 12 C8 11.4 11.4 8 12 0Z" fill="currentColor"/></symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="header-icons" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </div>
+    <a class="brand" href="/" aria-label="ORÉA Jewelry House, accueil">
+      <svg class="brand-star" aria-hidden="true" style="color:var(--gold-light)"><use href="#star"/></svg>
+      <span class="brand-name">ORÉA</span>
+      <span class="brand-sub">JEWELRY HOUSE</span>
+    </a>
+    <div class="header-icons header-icons--right" aria-hidden="true">
+      <svg class="ic-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="M15.8 15.8 21 21"/></svg>
+      <svg class="ic-heart" viewBox="0 0 24 24"><path d="M12 20.5s-8-4.9-8-11A4.5 4.5 0 0 1 12 6.6 4.5 4.5 0 0 1 20 9.5c0 6.1-8 11-8 11z"/></svg>
+      <svg class="ic-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1 13H6L5 8z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></svg>
+    </div>
+  </header>
+
+  <main class="hero">
+    <div class="hero-bg" aria-hidden="true">
+      <picture>
+        <source media="(max-aspect-ratio: 1/1)" type="image/webp" srcset="assets/bg-portrait.webp">
+        <source media="(max-aspect-ratio: 1/1)" srcset="assets/bg-portrait.jpg">
+        <source type="image/webp" srcset="assets/bg-900.webp 900w, assets/bg-1600.webp 1600w" sizes="100vw">
+        <img src="assets/bg-1600.jpg" srcset="assets/bg-900.jpg 900w, assets/bg-1600.jpg 1600w" sizes="100vw" alt="Carte ORÉA Jewelry House tenue par une main gantée de velours bordeaux" fetchpriority="high">
+      </picture>
+    </div>
+
+    <div class="hero-content">
+      <h1 class="coming"><span>Coming</span> <span>Soon</span></h1>
+
+      <div class="divider" aria-hidden="true"><svg><use href="#star"/></svg></div>
+
+      <p class="tagline">Soyez les premiers informés du lancement <br class="br-m">et bénéficiez d’avantages exclusifs.</p>
+
+      <!-- Les inscriptions sont envoyées à Brevo (liste « Coming Soon »). L'adresse du formulaire est dans app.js. -->
+      <form class="signup" method="POST" action="#" novalidate>
+        <input type="hidden" name="locale" value="fr">
+        <input type="hidden" name="html_type" value="simple">
+        <p class="hidden"><label>Ne pas remplir : <input name="email_address_check" value="" tabindex="-1" autocomplete="off"></label></p>
+
+        <div class="field">
+          <div class="input-wrap">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="1.5"/><path d="m3 6 9 7 9-7"/></svg>
+            <label for="email" class="sr-only">Votre adresse email</label>
+            <input id="email" type="email" name="EMAIL" placeholder="Votre adresse email" autocomplete="email" inputmode="email" required>
+          </div>
+          <button class="btn" type="submit">Être averti</button>
+        </div>
+
+        <label class="consent">
+          <input type="checkbox" name="OPT_IN" value="1" required>
+          <span>J’accepte de recevoir les emails d’ORÉA Jewelry House. Désinscription à tout moment. <a href="/confidentialite.html">Confidentialité</a></span>
+        </label>
+
+        <p class="form-message" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </main>
+
+  <ul class="features">
+      <li>
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 5h14l6 7-13 16L3 12z"/><path d="M3 12h26M12 5l-2 7 6 16 6-16-2-7"/></svg>
+        Bijoux d’exception
+      </li>
+      <li>
+        <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="11" width="24" height="6" rx="1"/><path d="M6 17v11h20V17M16 11v17M16 11c-2-5-8-7-8-3s8 3 8 3zm0 0c2-5 8-7 8-3s-8 3-8 3z"/></svg>
+        Éditions limitées
+      </li>
+      <li>
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3 5 7v8c0 7 5 12 11 14 6-2 11-7 11-14V7z"/><path d="m11 16 4 4 7-8"/></svg>
+        Paiement sécurisé
+      </li>
+      <li>
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 8h17v15H2zM19 13h6l5 5v5h-11z"/><circle cx="8" cy="24.5" r="2.5"/><circle cx="24" cy="24.5" r="2.5"/><path d="M5 12h7M5 16h5"/></svg>
+        Livraison rapide
+      </li>
+  </ul>
+
+  <footer class="site-footer">
+    © <span id="year">2026</span> ORÉA Jewelry House · <a href="/confidentialite.html">Confidentialité</a>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
