@@ -13,7 +13,7 @@
   --gold-dark: #b47a46;
   --ivory: #f8e7d2;
   --gold-gradient: linear-gradient(180deg, #fbe2bf 0%, #e8b47e 45%, #b8773f 75%, #e9bb86 100%);
-  --shimmer-duration: 6s;
+  --shimmer-duration: 10s;
   --shimmer-ease: cubic-bezier(.45, .05, .25, 1);
   --serif-caps: "Cinzel", "Trajan Pro", Georgia, serif;
   --serif: "Cormorant Garamond", Garamond, Georgia, serif;
@@ -250,6 +250,9 @@ body.page-legal { height: auto; min-height: 100vh; }
 /* ---------- Mobile (écran vertical) ---------- */
 @media (max-aspect-ratio: 1/1) {
   .hero-bg img { object-position: 50% 0; }
+  .features li { gap: 3px; font-size: clamp(8.25px, 1.35vh, 12px); }
+  .features svg { width: clamp(15px, 2.4vh, 22.5px); height: clamp(15px, 2.4vh, 22.5px); }
+  .consent { width: calc(100% - 24px); max-width: 340px; text-align: center; }
 }
 @media (min-aspect-ratio: 1/1) { .br-m { display: none; } }
 
