@@ -13,6 +13,8 @@
   --gold-dark: #b47a46;
   --ivory: #f8e7d2;
   --gold-gradient: linear-gradient(180deg, #fbe2bf 0%, #e8b47e 45%, #b8773f 75%, #e9bb86 100%);
+  --shimmer-duration: 6s;
+  --shimmer-ease: cubic-bezier(.45, .05, .25, 1);
   --serif-caps: "Cinzel", "Trajan Pro", Georgia, serif;
   --serif: "Cormorant Garamond", Garamond, Georgia, serif;
   --sans: "Montserrat", "Helvetica Neue", Arial, sans-serif;
@@ -290,12 +292,12 @@ body.page-legal { height: auto; min-height: 100vh; }
   background-size: 250% 100%, 100% 100%;
   background-repeat: no-repeat;
   background-position: 160% 0, 0 0;
-  animation: shimmer-text 4.5s cubic-bezier(.45, .05, .25, 1) infinite;
+  animation: shimmer-text var(--shimmer-duration) var(--shimmer-ease) infinite;
 }
 @keyframes shimmer-text {
-  0%   { background-position: 160% 0, 0 0; }
-  55%  { background-position: -60% 0, 0 0; }
-  100% { background-position: -60% 0, 0 0; }
+  0%   { background-position: -60% 0, 0 0; }
+  45%  { background-position: 160% 0, 0 0; }
+  100% { background-position: 160% 0, 0 0; }
 }
 
 .btn { overflow: hidden; isolation: isolate; }
@@ -305,8 +307,7 @@ body.page-legal { height: auto; min-height: 100vh; }
   width: 45%;
   background: linear-gradient(105deg, rgba(255,255,255,0) 0%, rgba(255, 255, 255, .9) 50%, rgba(255,255,255,0) 100%);
   transform: skewX(-18deg);
-  animation: shimmer-btn 4.5s cubic-bezier(.45, .05, .25, 1) infinite;
-  animation-delay: 1.2s;
+  animation: shimmer-btn var(--shimmer-duration) var(--shimmer-ease) infinite;
   pointer-events: none;
   z-index: 1;
 }
